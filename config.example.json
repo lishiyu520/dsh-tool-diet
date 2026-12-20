@@ -1,0 +1,20 @@
+{
+  "defaultMode": "full",
+  "groups": [
+    {
+      "id": "video",
+      "label": "Video tools",
+      "match": ["mcp__video__*", "video_*", "clip_*"]
+    },
+    {
+      "id": "game",
+      "label": "Game tools",
+      "match": ["mcp__game__*", "game_*"]
+    }
+  ],
+  "modes": {
+    "full": { "label": "Everything visible", "hide": [] },
+    "daily": { "label": "Daily work", "hide": ["video", "game"] },
+    "no-mcp": { "label": "Hide automatic MCP groups", "hide": ["mcp:*"] }
+  }
+}
